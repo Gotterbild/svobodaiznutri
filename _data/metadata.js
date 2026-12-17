@@ -1,6 +1,7 @@
 module.exports = {
-  lastYear: 2021,
+  lastYear: 2027,
   url: 'https://svobodaiznutri.com',
+  email: 'svobodaiznutri.reliable037@passmail.com',
   language: 'ru',
   locale: 'ru_RU',
   logo: '/images/logoname.png',
@@ -56,7 +57,7 @@ module.exports = {
     archiveNotice: 'This site is archived and no longer updated.',
     translationNotice: 'This is a machine translation from Russian.',
     translationOriginal: 'Read the original',
-    title: 'Freedom Within',
+    title: 'Free by Design',
     slogan: 'Ecology of thinking, harmony of life',
     description: 'How do you build a house for just 100,000 roubles? Building an earthbag house with our own hands. Mistakes we made while founding an eco-village.',
     keywords: [

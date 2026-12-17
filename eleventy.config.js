@@ -117,6 +117,11 @@ module.exports = function(eleventyConfig) {
 	eleventyConfig.addFilter("termUrl", (term, kind, lang) => listingUrl(lang || "ru", kind, term, 0));
 	eleventyConfig.addFilter("rebaseAssets", rebaseAssets);
 
+	// Translations keep the original's links to other posts (`/ru-slug/`): on English pages they lead to the
+	// translation when there is one, and to the Russian original until then
+	eleventyConfig.addFilter("localizeLinks", (html, lang) => lang === "en" ? localizeLinks(html) : html);
+	eleventyConfig.on("eleventy.before", () => { enUrls = null; });
+
 	// Meta description of a post or page without its own: the first paragraph of its text, cut to ~160 characters
 	eleventyConfig.addFilter("summary", (html, maxLength = 160) => {
 		const text = html.split('<div class="text">')[1] || "";
@@ -220,6 +225,28 @@ function rebaseAssets(html, base) {
 	return html.replace(/(src|href|data-full)="images\//g, `$1="${base}images/`);
 }
 
+// Russian URL → English URL of every translated post or page, read from the files' front matter
+let enUrls = null;
+function englishUrls() {
+	if (enUrls) return enUrls;
+	enUrls = new Map([["/", "/en/"]]);
+	for (const file of fs.readdirSync("content", { recursive: true })) {
+		const bundle = bundleInfo(path.join("content", file));
+		if (!bundle || bundle.lang !== "en") continue;
+		const enUrl = matter.read(path.join("content", file)).data.permalink;
+		if (enUrl) enUrls.set(ruUrlOf(path.join("content", file)), enUrl);
+	}
+	return enUrls;
+}
+
+function localizeLinks(html) {
+	const urls = englishUrls();
+	return html.replace(/href="(?:https?:\/\/svobodaiznutri\.(?:com|ru))?(\/[^"#?]*)([#?][^"]*)?"/g, (link, url, rest) => {
+		const enUrl = urls.get(url.endsWith("/") ? url : `${url}/`);
+		return enUrl ? `href="${enUrl}${rest || ""}"` : link;
+	});
+}
+
 function postsOf(collectionApi, lang) {
 	return collectionApi.getFilteredByGlob(POSTS_GLOB).filter(item => (item.data.lang || "ru") === lang);
 }
@@ -238,12 +265,12 @@ function listingUrl(lang, kind, term, index) {
 }
 
 function listingPages(collectionApi) {
-	// Posts of every listing, newest first
+	// The home page lists posts oldest first, so the story reads in order; categories and tags list them newest first
 	const groups = [];
 	for (const lang of LANGS) {
 		const posts = [...postsOf(collectionApi, lang)].reverse();
 		if (!posts.length) continue;
-		groups.push({ lang, kind: "home", term: null, posts });
+		groups.push({ lang, kind: "home", term: null, posts: [...posts].reverse() });
 		for (const [kind, dataKey] of [["category", "categories"], ["tag", "tags"]]) {
 			const byTerm = new Map();
 			for (const post of posts) {

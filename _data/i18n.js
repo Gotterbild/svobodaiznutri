@@ -14,6 +14,7 @@ module.exports = {
 		nextPage: 'Следующая страница',
 		logo: 'Логотип',
 		language: 'Язык',
+		emailUs: 'Написать нам',
 	},
 	en: {
 		allPosts: 'All posts',
@@ -28,5 +29,6 @@ module.exports = {
 		nextPage: 'Next page',
 		logo: 'Logo',
 		language: 'Language',
+		emailUs: 'Email us',
 	},
 }

@@ -26,7 +26,7 @@ layout: layouts/base.njk
 	</div>
 
 	<div class="text">
-		{{ content | safe }}
+		{{ content | localizeLinks(lang) | safe }}
 
 		{%- set langPosts = collections.postsEn if lang == "en" else collections.posts %}
 		{%- set previousPost = langPosts | getPreviousCollectionItem(page) %}

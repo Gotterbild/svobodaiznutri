@@ -22,7 +22,7 @@
 			</header>
 		</div>
 		<div class="text">
-			{{ post.templateContent | postExcerpt | rebaseAssets(postAssets) | safe }}
+			{{ post.templateContent | postExcerpt | rebaseAssets(postAssets) | localizeLinks(lang) | safe }}
 			{% if not post.data.noReadModeButton %}
 				<a class="readmore" href="{{ post.url }}">{{ t.readMore }}</a>
 			{% endif %}

@@ -30,7 +30,7 @@ permalink: "{{ feed.url }}"
 		<link href="{{ absolutePostUrl }}"/>
 		<updated>{{ post.date | dateToRfc3339 }}</updated>
 		<id>{{ absolutePostUrl }}</id>
-		<content type="html">{{ post.templateContent | rebaseAssets(post.data.assetBase or post.url) | transformWithHtmlBase(absolutePostUrl, post.url) }}</content>
+		<content type="html">{{ post.templateContent | rebaseAssets(post.data.assetBase or post.url) | localizeLinks(lang) | transformWithHtmlBase(absolutePostUrl, post.url) }}</content>
 	</entry>
 	{%- endfor %}
 </feed>

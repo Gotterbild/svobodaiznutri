@@ -457,27 +457,21 @@ iframe { max-width: 100% !important; width: 100%; margin-left: auto; margin: 1em
 		background: url('images/wood-dark.png') center center repeat #181310;
 		color: #fff;
 	}
-/* Below 768px there is no room for it next to the logo: there it is the last item of the burger menu */
+/* Below 768px it gets its own row under the logo and the burger, centred */
+#header .header-content { flex-wrap: wrap; }
 #header .header-content .lang-switch {
-	display: none;
-	margin-left: auto;
-	margin-right: 1rem;
-	font-size: 1.125em;
-}
-#header .menu-mobile .lang-switch {
-	display: flex;
+	order: 3;
+	width: 100%;
 	justify-content: center;
-	padding: 0.5em 1em 1em;
+	margin-top: 0.75rem;
 	font-size: 1.125em;
 }
-	#header .menu-mobile .lang-switch a,
-	#header .menu-mobile .lang-switch span {
-		display: inline-block;
-		padding: 0.375em 0.75em;
-	}
 @media ( min-width: 768px ) {
-	#header .header-content .lang-switch { display: flex; }
-	#header .menu-mobile .lang-switch { display: none; }
+	#header .header-content .lang-switch {
+		order: 0;
+		width: auto;
+		margin: 0 1rem 0 auto;
+	}
 }
 #footer .lang-switch {
 	justify-content: center;
@@ -574,3 +568,27 @@ iframe { max-width: 100% !important; width: 100%; margin-left: auto; margin: 1em
 	.lightbox .lightbox-prev,
 	.lightbox .lightbox-next { top: auto; bottom: 0; transform: none; }
 }
+
+/* Unit conversions: see initUnitTips() in js/script.js */
+abbr[data-tip] {
+	text-decoration: underline dotted;
+	text-underline-offset: 0.2em;
+	cursor: help;
+}
+	abbr[data-tip]:focus { outline: none; }
+	abbr[data-tip]:focus-visible { outline: 2px solid #98816A; outline-offset: 2px; }
+.unit-tip {
+	position: absolute;
+	z-index: 1000;
+	max-width: min(20rem, calc(100vw - 1rem));
+	padding: 0.5em 0.75em;
+	background: url('images/wood-dark.png') center top repeat #181310;
+	color: #fff;
+	font-family: 'Ubuntu Condensed', sans-serif;
+	font-size: 0.95rem;
+	line-height: 1.35;
+	border-radius: 3px;
+	box-shadow: 0 0.25rem 1rem rgba(24, 19, 16, 0.35);
+	pointer-events: none;
+}
+.unit-tip[hidden] { display: none; }

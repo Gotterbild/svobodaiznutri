@@ -9,6 +9,6 @@ layout: layouts/base.njk
 	</div>
 
 	<div class="text">
-		{{ content | safe }}
+		{{ content | localizeLinks(lang) | safe }}
 	</div>
 </article>

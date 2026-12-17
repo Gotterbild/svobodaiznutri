@@ -7,4 +7,5 @@
 			href="{{ (item.term | termUrl('category', lang)) if item.term else ('/en/' if lang == 'en' else '/') }}"
 		>{{ name }}</a>
 	{% endfor %}
+	<a class="menu-item menu-item-email" title="{{ t.emailUs }}" href="mailto:{{ metadata.email }}">{{ t.emailUs }}</a>
 </nav>
