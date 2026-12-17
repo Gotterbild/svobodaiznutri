@@ -1,303 +1,1053 @@
 <?xml version="1.0" encoding="utf-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 	<url>
 		<loc>https://svobodaiznutri.com/</loc>
 		<lastmod>2018-10-23</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/</loc>
+		<lastmod>2018-10-23</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/a-house-for-100000-roubles/</loc>
+		<lastmod>2013-12-29</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/dom-za-100-tysyach-rubley/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/a-house-for-100000-roubles/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/dom-za-100-tysyach-rubley/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/dom-za-100-tysyach-rubley/</loc>
 		<lastmod>2013-12-29</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/dom-za-100-tysyach-rubley/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/a-house-for-100000-roubles/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/dom-za-100-tysyach-rubley/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/how-it-all-began/</loc>
+		<lastmod>2013-12-29</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/s-chego-vsyo-nachalos/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-it-all-began/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/s-chego-vsyo-nachalos/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/s-chego-vsyo-nachalos/</loc>
 		<lastmod>2013-12-29</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/s-chego-vsyo-nachalos/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-it-all-began/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/s-chego-vsyo-nachalos/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/eco-building-techniques-primer/</loc>
+		<lastmod>2013-12-29</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/likbez-po-tehnologiam-ekostroitelstva/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-building-techniques-primer/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/likbez-po-tehnologiam-ekostroitelstva/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/likbez-po-tehnologiam-ekostroitelstva/</loc>
 		<lastmod>2013-12-29</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/likbez-po-tehnologiam-ekostroitelstva/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-building-techniques-primer/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/likbez-po-tehnologiam-ekostroitelstva/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/why-did-i-make-my-house-round/</loc>
+		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/zachem-ya-zakruglil-svoy-dom/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/why-did-i-make-my-house-round/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/zachem-ya-zakruglil-svoy-dom/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/zachem-ya-zakruglil-svoy-dom/</loc>
 		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/zachem-ya-zakruglil-svoy-dom/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/why-did-i-make-my-house-round/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/zachem-ya-zakruglil-svoy-dom/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/why-did-i-bury-my-house/</loc>
+		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/zachem-ya-zakopal-svoy-dom/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/why-did-i-bury-my-house/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/zachem-ya-zakopal-svoy-dom/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/zachem-ya-zakopal-svoy-dom/</loc>
 		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/zachem-ya-zakopal-svoy-dom/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/why-did-i-bury-my-house/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/zachem-ya-zakopal-svoy-dom/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/orienting-the-house-to-the-sun/</loc>
+		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/orientiruem-dom-po-solntsu/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/orienting-the-house-to-the-sun/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/orientiruem-dom-po-solntsu/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/orientiruem-dom-po-solntsu/</loc>
 		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/orientiruem-dom-po-solntsu/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/orienting-the-house-to-the-sun/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/orientiruem-dom-po-solntsu/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/passive-houses-and-hydronic-heating/</loc>
+		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/otoplenie-passivnie-doma-i-vodyanoe-otoplenie/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/passive-houses-and-hydronic-heating/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/otoplenie-passivnie-doma-i-vodyanoe-otoplenie/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/otoplenie-passivnie-doma-i-vodyanoe-otoplenie/</loc>
 		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/otoplenie-passivnie-doma-i-vodyanoe-otoplenie/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/passive-houses-and-hydronic-heating/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/otoplenie-passivnie-doma-i-vodyanoe-otoplenie/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/dutch-stoves-and-russian-stoves/</loc>
+		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/otoplenie-pechi-gollandki-i-russkie/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/dutch-stoves-and-russian-stoves/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/otoplenie-pechi-gollandki-i-russkie/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/otoplenie-pechi-gollandki-i-russkie/</loc>
 		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/otoplenie-pechi-gollandki-i-russkie/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/dutch-stoves-and-russian-stoves/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/otoplenie-pechi-gollandki-i-russkie/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/bell-stoves-and-double-bell-stoves/</loc>
+		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/otoplenie-pechi-kolpakovye-i-dvuhkolpakovye/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/bell-stoves-and-double-bell-stoves/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/otoplenie-pechi-kolpakovye-i-dvuhkolpakovye/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/otoplenie-pechi-kolpakovye-i-dvuhkolpakovye/</loc>
 		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/otoplenie-pechi-kolpakovye-i-dvuhkolpakovye/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/bell-stoves-and-double-bell-stoves/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/otoplenie-pechi-kolpakovye-i-dvuhkolpakovye/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/rocket-stoves-and-top-down-burning/</loc>
+		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/raketnye-pechi-i-verhniy-rozjig/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/rocket-stoves-and-top-down-burning/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/raketnye-pechi-i-verhniy-rozjig/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/raketnye-pechi-i-verhniy-rozjig/</loc>
 		<lastmod>2013-12-30</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/raketnye-pechi-i-verhniy-rozjig/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/rocket-stoves-and-top-down-burning/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/raketnye-pechi-i-verhniy-rozjig/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/stoves-outside-air-supply-and-secondary-air/</loc>
+		<lastmod>2014-01-02</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/otoplenie-pechi-vneshniy-pritok-i-vtorichniy-vozduh/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/stoves-outside-air-supply-and-secondary-air/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/otoplenie-pechi-vneshniy-pritok-i-vtorichniy-vozduh/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/otoplenie-pechi-vneshniy-pritok-i-vtorichniy-vozduh/</loc>
 		<lastmod>2014-01-02</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/otoplenie-pechi-vneshniy-pritok-i-vtorichniy-vozduh/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/stoves-outside-air-supply-and-secondary-air/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/otoplenie-pechi-vneshniy-pritok-i-vtorichniy-vozduh/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/finding-a-place-for-the-house-1/</loc>
+		<lastmod>2014-01-07</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/poisk-mesta-pod-dom-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/finding-a-place-for-the-house-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/poisk-mesta-pod-dom-1/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/poisk-mesta-pod-dom-1/</loc>
 		<lastmod>2014-01-07</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/poisk-mesta-pod-dom-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/finding-a-place-for-the-house-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/poisk-mesta-pod-dom-1/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/finding-a-place-for-the-house-2/</loc>
+		<lastmod>2014-01-10</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/poisk-mesta-pod-dom-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/finding-a-place-for-the-house-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/poisk-mesta-pod-dom-2/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/poisk-mesta-pod-dom-2/</loc>
 		<lastmod>2014-01-10</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/poisk-mesta-pod-dom-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/finding-a-place-for-the-house-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/poisk-mesta-pod-dom-2/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/design-marking-out-and-digging/</loc>
+		<lastmod>2014-01-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/proekt-razmetka-i-nachalo-rytia/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/design-marking-out-and-digging/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/proekt-razmetka-i-nachalo-rytia/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/proekt-razmetka-i-nachalo-rytia/</loc>
 		<lastmod>2014-01-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/proekt-razmetka-i-nachalo-rytia/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/design-marking-out-and-digging/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/proekt-razmetka-i-nachalo-rytia/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/about-life-in-a-tree/</loc>
+		<lastmod>2014-01-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/pro-jizn-na-dereve/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/about-life-in-a-tree/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/pro-jizn-na-dereve/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/pro-jizn-na-dereve/</loc>
 		<lastmod>2014-01-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/pro-jizn-na-dereve/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/about-life-in-a-tree/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/pro-jizn-na-dereve/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/digging-the-pit-by-hand/</loc>
+		<lastmod>2014-01-20</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/vredniy-ekskavator-ili-roem-kotlovan-vruchnuyu/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/digging-the-pit-by-hand/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/vredniy-ekskavator-ili-roem-kotlovan-vruchnuyu/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/vredniy-ekskavator-ili-roem-kotlovan-vruchnuyu/</loc>
 		<lastmod>2014-01-20</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/vredniy-ekskavator-ili-roem-kotlovan-vruchnuyu/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/digging-the-pit-by-hand/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/vredniy-ekskavator-ili-roem-kotlovan-vruchnuyu/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/eco-house-foundation-1/</loc>
+		<lastmod>2014-01-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/fundament-dlya-ekodoma-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-foundation-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/fundament-dlya-ekodoma-1/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/fundament-dlya-ekodoma-1/</loc>
 		<lastmod>2014-01-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/fundament-dlya-ekodoma-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-foundation-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/fundament-dlya-ekodoma-1/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/eco-house-foundation-2/</loc>
+		<lastmod>2014-01-24</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/fundament-dlya-ekodoma-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-foundation-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/fundament-dlya-ekodoma-2/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/fundament-dlya-ekodoma-2/</loc>
 		<lastmod>2014-01-24</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/fundament-dlya-ekodoma-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-foundation-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/fundament-dlya-ekodoma-2/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/foundations-primer-soils-and-groundwater/</loc>
+		<lastmod>2014-01-29</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/likbez-po-fundamentam-grunt-voda/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/foundations-primer-soils-and-groundwater/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/likbez-po-fundamentam-grunt-voda/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/likbez-po-fundamentam-grunt-voda/</loc>
 		<lastmod>2014-01-29</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/likbez-po-fundamentam-grunt-voda/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/foundations-primer-soils-and-groundwater/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/likbez-po-fundamentam-grunt-voda/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/foundations-primer-criticism/</loc>
+		<lastmod>2014-02-10</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/likbez-po-fundamentam-kritika/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/foundations-primer-criticism/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/likbez-po-fundamentam-kritika/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/likbez-po-fundamentam-kritika/</loc>
 		<lastmod>2014-02-10</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/likbez-po-fundamentam-kritika/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/foundations-primer-criticism/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/likbez-po-fundamentam-kritika/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/foundations-primer-eco-and-non-eco/</loc>
+		<lastmod>2014-02-16</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/likbez-po-fundamentam-eko-i-ne-eko/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/foundations-primer-eco-and-non-eco/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/likbez-po-fundamentam-eko-i-ne-eko/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/likbez-po-fundamentam-eko-i-ne-eko/</loc>
 		<lastmod>2014-02-16</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/likbez-po-fundamentam-eko-i-ne-eko/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/foundations-primer-eco-and-non-eco/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/likbez-po-fundamentam-eko-i-ne-eko/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/high-and-low-thermal-mass-houses/</loc>
+		<lastmod>2014-02-26</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/inercionnye-i-bezinercionnye-doma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/high-and-low-thermal-mass-houses/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/inercionnye-i-bezinercionnye-doma/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/inercionnye-i-bezinercionnye-doma/</loc>
 		<lastmod>2014-02-26</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/inercionnye-i-bezinercionnye-doma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/high-and-low-thermal-mass-houses/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/inercionnye-i-bezinercionnye-doma/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/what-to-build-eco-house-walls-from/</loc>
+		<lastmod>2014-03-14</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/what-to-build-eco-house-walls-from/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma/</loc>
 		<lastmod>2014-03-14</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/what-to-build-eco-house-walls-from/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/what-to-build-eco-house-walls-from-2-superadobe/</loc>
+		<lastmod>2014-03-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma-2-supersaman/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/what-to-build-eco-house-walls-from-2-superadobe/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma-2-supersaman/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma-2-supersaman/</loc>
 		<lastmod>2014-03-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma-2-supersaman/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/what-to-build-eco-house-walls-from-2-superadobe/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/iz-chego-stroit-steny-ekodoma-2-supersaman/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/building-with-earthbags/</loc>
+		<lastmod>2014-04-04</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/stroim-iz-meshkov-s-gruntom/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/building-with-earthbags/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/stroim-iz-meshkov-s-gruntom/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/stroim-iz-meshkov-s-gruntom/</loc>
 		<lastmod>2014-04-04</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/stroim-iz-meshkov-s-gruntom/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/building-with-earthbags/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/stroim-iz-meshkov-s-gruntom/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/eco-house-roof-1/</loc>
+		<lastmod>2014-04-06</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-roof-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-1/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/krysha-dlya-ekodoma-1/</loc>
 		<lastmod>2014-04-06</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-roof-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-1/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/eco-house-roof-2/</loc>
+		<lastmod>2014-04-11</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-roof-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-2/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/krysha-dlya-ekodoma-2/</loc>
 		<lastmod>2014-04-11</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-roof-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-2/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/eco-house-roof-3/</loc>
+		<lastmod>2014-04-20</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-3/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-roof-3/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-3/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/krysha-dlya-ekodoma-3/</loc>
 		<lastmod>2014-04-20</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-3/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-house-roof-3/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/krysha-dlya-ekodoma-3/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/eco-building-in-winter/</loc>
+		<lastmod>2014-04-24</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/ekostroitelstvo-v-zimniy-period/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-building-in-winter/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/ekostroitelstvo-v-zimniy-period/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/ekostroitelstvo-v-zimniy-period/</loc>
 		<lastmod>2014-04-24</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/ekostroitelstvo-v-zimniy-period/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/eco-building-in-winter/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/ekostroitelstvo-v-zimniy-period/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/building-your-own-house-myth-or-reality/</loc>
+		<lastmod>2014-05-05</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/postroit-sebe-dom-mif-ili-realnost/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/building-your-own-house-myth-or-reality/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/postroit-sebe-dom-mif-ili-realnost/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/postroit-sebe-dom-mif-ili-realnost/</loc>
 		<lastmod>2014-05-05</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/postroit-sebe-dom-mif-ili-realnost/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/building-your-own-house-myth-or-reality/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/postroit-sebe-dom-mif-ili-realnost/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/ideal-house-size/</loc>
+		<lastmod>2014-05-11</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/idealniy-razmer-doma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/ideal-house-size/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/idealniy-razmer-doma/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/idealniy-razmer-doma/</loc>
 		<lastmod>2014-05-11</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/idealniy-razmer-doma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/ideal-house-size/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/idealniy-razmer-doma/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/big-little-things-of-house-planning-1/</loc>
+		<lastmod>2014-05-18</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/bolshie-melochi-planirovanya-doma-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/big-little-things-of-house-planning-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/bolshie-melochi-planirovanya-doma-1/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/bolshie-melochi-planirovanya-doma-1/</loc>
 		<lastmod>2014-05-18</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/bolshie-melochi-planirovanya-doma-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/big-little-things-of-house-planning-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/bolshie-melochi-planirovanya-doma-1/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/big-little-things-of-house-planning-2/</loc>
+		<lastmod>2014-05-26</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/bolshie-melochi-planirovania-doma-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/big-little-things-of-house-planning-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/bolshie-melochi-planirovania-doma-2/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/bolshie-melochi-planirovania-doma-2/</loc>
 		<lastmod>2014-05-26</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/bolshie-melochi-planirovania-doma-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/big-little-things-of-house-planning-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/bolshie-melochi-planirovania-doma-2/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/clay-and-earth-concrete/</loc>
+		<lastmod>2014-06-02</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/glina-i-glinobeton/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/clay-and-earth-concrete/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/glina-i-glinobeton/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/glina-i-glinobeton/</loc>
 		<lastmod>2014-06-02</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/glina-i-glinobeton/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/clay-and-earth-concrete/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/glina-i-glinobeton/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/back-to-work-on-the-eco-house/</loc>
+		<lastmod>2014-06-09</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/prodolzhaem-rabotu-nad-ekodomom/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/back-to-work-on-the-eco-house/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/prodolzhaem-rabotu-nad-ekodomom/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/prodolzhaem-rabotu-nad-ekodomom/</loc>
 		<lastmod>2014-06-09</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/prodolzhaem-rabotu-nad-ekodomom/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/back-to-work-on-the-eco-house/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/prodolzhaem-rabotu-nad-ekodomom/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/thoughts-of-an-earthbag-house-owner/</loc>
+		<lastmod>2014-06-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/razmyshlenija-vladelca-doma-iz-meshkov/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/thoughts-of-an-earthbag-house-owner/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/razmyshlenija-vladelca-doma-iz-meshkov/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/razmyshlenija-vladelca-doma-iz-meshkov/</loc>
 		<lastmod>2014-06-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/razmyshlenija-vladelca-doma-iz-meshkov/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/thoughts-of-an-earthbag-house-owner/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/razmyshlenija-vladelca-doma-iz-meshkov/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/spaceships-ply-the-expanses-of-psychology/</loc>
+		<lastmod>2014-06-24</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kosmicheskie-korabli-borozdjat-prostory-psihologii/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/spaceships-ply-the-expanses-of-psychology/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kosmicheskie-korabli-borozdjat-prostory-psihologii/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/kosmicheskie-korabli-borozdjat-prostory-psihologii/</loc>
 		<lastmod>2014-06-24</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kosmicheskie-korabli-borozdjat-prostory-psihologii/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/spaceships-ply-the-expanses-of-psychology/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kosmicheskie-korabli-borozdjat-prostory-psihologii/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/why-i-moved-from-the-city-to-the-land/</loc>
+		<lastmod>2014-07-01</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/pochemu-ya-pereehal-iz-goroda-na-zemlu/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/why-i-moved-from-the-city-to-the-land/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/pochemu-ya-pereehal-iz-goroda-na-zemlu/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/pochemu-ya-pereehal-iz-goroda-na-zemlu/</loc>
 		<lastmod>2014-07-01</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/pochemu-ya-pereehal-iz-goroda-na-zemlu/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/why-i-moved-from-the-city-to-the-land/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/pochemu-ya-pereehal-iz-goroda-na-zemlu/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/electrifying-the-eco-house/</loc>
+		<lastmod>2014-07-06</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/elektrifikaciya-ekodoma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/electrifying-the-eco-house/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/elektrifikaciya-ekodoma/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/elektrifikaciya-ekodoma/</loc>
 		<lastmod>2014-07-06</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/elektrifikaciya-ekodoma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/electrifying-the-eco-house/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/elektrifikaciya-ekodoma/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/pages-from-a-diary/</loc>
+		<lastmod>2014-07-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/stranici-iz-dnevnika/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/pages-from-a-diary/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/stranici-iz-dnevnika/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/stranici-iz-dnevnika/</loc>
 		<lastmod>2014-07-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/stranici-iz-dnevnika/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/pages-from-a-diary/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/stranici-iz-dnevnika/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/how-to-make-dreams-come-true-1/</loc>
+		<lastmod>2014-07-23</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kak-realizovat-mechty-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-dreams-come-true-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kak-realizovat-mechty-1/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/kak-realizovat-mechty-1/</loc>
 		<lastmod>2014-07-23</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kak-realizovat-mechty-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-dreams-come-true-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kak-realizovat-mechty-1/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/a-whole-dump-truck-of-clay/</loc>
+		<lastmod>2014-08-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/celiy-samosval-gliny/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/a-whole-dump-truck-of-clay/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/celiy-samosval-gliny/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/celiy-samosval-gliny/</loc>
 		<lastmod>2014-08-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/celiy-samosval-gliny/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/a-whole-dump-truck-of-clay/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/celiy-samosval-gliny/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/how-to-make-dreams-come-true-the-book/</loc>
+		<lastmod>2014-09-02</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kak-realizovyvat-mechty-kniga/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-dreams-come-true-the-book/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kak-realizovyvat-mechty-kniga/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/kak-realizovyvat-mechty-kniga/</loc>
 		<lastmod>2014-09-02</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kak-realizovyvat-mechty-kniga/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-dreams-come-true-the-book/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kak-realizovyvat-mechty-kniga/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/freedom-from-within/</loc>
+		<lastmod>2014-09-03</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/chto-takoe-svoboda-iznutri/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/freedom-from-within/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/chto-takoe-svoboda-iznutri/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/chto-takoe-svoboda-iznutri/</loc>
 		<lastmod>2014-09-03</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/chto-takoe-svoboda-iznutri/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/freedom-from-within/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/chto-takoe-svoboda-iznutri/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/how-to-make-dreams-come-true-book/</loc>
+		<lastmod>2014-09-16</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kniga-kak-realizovyvat-mechty/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-dreams-come-true-book/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kniga-kak-realizovyvat-mechty/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/kniga-kak-realizovyvat-mechty/</loc>
 		<lastmod>2014-09-16</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kniga-kak-realizovyvat-mechty/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-dreams-come-true-book/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kniga-kak-realizovyvat-mechty/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/the-moose-wonder-stove/</loc>
+		<lastmod>2014-09-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/sohataya-chudo-pech/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/the-moose-wonder-stove/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/sohataya-chudo-pech/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/sohataya-chudo-pech/</loc>
 		<lastmod>2014-09-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/sohataya-chudo-pech/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/the-moose-wonder-stove/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/sohataya-chudo-pech/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/a-readers-letter-on-prettiness/</loc>
+		<lastmod>2014-10-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/pismo-chitatelya-o-krasivostyah/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/a-readers-letter-on-prettiness/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/pismo-chitatelya-o-krasivostyah/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/pismo-chitatelya-o-krasivostyah/</loc>
 		<lastmod>2014-10-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/pismo-chitatelya-o-krasivostyah/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/a-readers-letter-on-prettiness/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/pismo-chitatelya-o-krasivostyah/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/on-the-space-of-a-house/</loc>
+		<lastmod>2014-11-08</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/o-prostranstve-doma-ili-nashe-malenkoe-sumashestvie/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/on-the-space-of-a-house/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/o-prostranstve-doma-ili-nashe-malenkoe-sumashestvie/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/o-prostranstve-doma-ili-nashe-malenkoe-sumashestvie/</loc>
 		<lastmod>2014-11-08</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/o-prostranstve-doma-ili-nashe-malenkoe-sumashestvie/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/on-the-space-of-a-house/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/o-prostranstve-doma-ili-nashe-malenkoe-sumashestvie/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/the-border-is-where-the-peasant-ploughs/</loc>
+		<lastmod>2014-11-27</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/granica-tam-gde-krestianin-pashet/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/the-border-is-where-the-peasant-ploughs/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/granica-tam-gde-krestianin-pashet/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/granica-tam-gde-krestianin-pashet/</loc>
 		<lastmod>2014-11-27</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/granica-tam-gde-krestianin-pashet/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/the-border-is-where-the-peasant-ploughs/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/granica-tam-gde-krestianin-pashet/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/the-most-important-thing/</loc>
+		<lastmod>2014-12-28</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/samoe-glavnoe/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/the-most-important-thing/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/samoe-glavnoe/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/samoe-glavnoe/</loc>
 		<lastmod>2014-12-28</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/samoe-glavnoe/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/the-most-important-thing/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/samoe-glavnoe/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/thoughts-and-goals/</loc>
+		<lastmod>2015-01-31</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/mysli-i-celi/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/thoughts-and-goals/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/mysli-i-celi/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/mysli-i-celi/</loc>
 		<lastmod>2015-01-31</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/mysli-i-celi/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/thoughts-and-goals/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/mysli-i-celi/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/our-stove-drawing-and-how-it-works/</loc>
+		<lastmod>2015-02-14</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/chertyozh-pechi-i-printsipy-raboty/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/our-stove-drawing-and-how-it-works/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/chertyozh-pechi-i-printsipy-raboty/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/chertyozh-pechi-i-printsipy-raboty/</loc>
 		<lastmod>2015-02-14</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/chertyozh-pechi-i-printsipy-raboty/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/our-stove-drawing-and-how-it-works/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/chertyozh-pechi-i-printsipy-raboty/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-1-preparation/</loc>
+		<lastmod>2015-03-01</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kak-sdelat-chudo-pech-1-podgotovka/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-1-preparation/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kak-sdelat-chudo-pech-1-podgotovka/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/kak-sdelat-chudo-pech-1-podgotovka/</loc>
 		<lastmod>2015-03-01</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kak-sdelat-chudo-pech-1-podgotovka/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-1-preparation/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kak-sdelat-chudo-pech-1-podgotovka/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/hidden-weapon-clothing/</loc>
+		<lastmod>2015-03-07</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/skritoe-oruzhie-oderzhda/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/hidden-weapon-clothing/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/skritoe-oruzhie-oderzhda/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/skritoe-oruzhie-oderzhda/</loc>
 		<lastmod>2015-03-07</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/skritoe-oruzhie-oderzhda/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/hidden-weapon-clothing/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/skritoe-oruzhie-oderzhda/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-2-the-dome/</loc>
+		<lastmod>2015-03-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kupol-pechi/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-2-the-dome/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kupol-pechi/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/kupol-pechi/</loc>
 		<lastmod>2015-03-21</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kupol-pechi/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-2-the-dome/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kupol-pechi/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/an-efficient-wind-turbine/</loc>
+		<lastmod>2015-04-04</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/effektivny-vetryak/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/an-efficient-wind-turbine/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/effektivny-vetryak/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/effektivny-vetryak/</loc>
 		<lastmod>2015-04-04</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/effektivny-vetryak/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/an-efficient-wind-turbine/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/effektivny-vetryak/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-3-practice/</loc>
+		<lastmod>2015-04-11</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kak-sdelat-chudo-pech-3-praktika/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-3-practice/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kak-sdelat-chudo-pech-3-praktika/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/kak-sdelat-chudo-pech-3-praktika/</loc>
 		<lastmod>2015-04-11</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kak-sdelat-chudo-pech-3-praktika/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/how-to-make-a-wonder-stove-3-practice/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kak-sdelat-chudo-pech-3-praktika/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/a-diy-dome-house-on-a-shoestring/</loc>
+		<lastmod>2015-04-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kupolny-dom-svoimi-rukami-i-minimalnymi-sredstvami/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/a-diy-dome-house-on-a-shoestring/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kupolny-dom-svoimi-rukami-i-minimalnymi-sredstvami/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/kupolny-dom-svoimi-rukami-i-minimalnymi-sredstvami/</loc>
 		<lastmod>2015-04-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/kupolny-dom-svoimi-rukami-i-minimalnymi-sredstvami/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/a-diy-dome-house-on-a-shoestring/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/kupolny-dom-svoimi-rukami-i-minimalnymi-sredstvami/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/fire/</loc>
+		<lastmod>2015-04-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/fire/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/fire/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/fire/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/fire/</loc>
 		<lastmod>2015-04-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/fire/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/fire/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/fire/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/new-opportunities-and-a-big-surprise/</loc>
+		<lastmod>2015-05-01</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/novye-vozmozhnosti-i-bolshoy-surpriz/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/new-opportunities-and-a-big-surprise/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/novye-vozmozhnosti-i-bolshoy-surpriz/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/novye-vozmozhnosti-i-bolshoy-surpriz/</loc>
 		<lastmod>2015-05-01</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/novye-vozmozhnosti-i-bolshoy-surpriz/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/new-opportunities-and-a-big-surprise/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/novye-vozmozhnosti-i-bolshoy-surpriz/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/our-neighbour-roma/</loc>
+		<lastmod>2015-05-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/nash-sosed-roma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/our-neighbour-roma/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/nash-sosed-roma/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/nash-sosed-roma/</loc>
 		<lastmod>2015-05-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/nash-sosed-roma/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/our-neighbour-roma/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/nash-sosed-roma/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/choosing-a-plot-legal-questions/</loc>
+		<lastmod>2015-05-23</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/vybor-uchastka-juridicheskie-voprosy-i-novyj-zemelnyj-kodeks/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/choosing-a-plot-legal-questions/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/vybor-uchastka-juridicheskie-voprosy-i-novyj-zemelnyj-kodeks/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/vybor-uchastka-juridicheskie-voprosy-i-novyj-zemelnyj-kodeks/</loc>
 		<lastmod>2015-05-23</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/vybor-uchastka-juridicheskie-voprosy-i-novyj-zemelnyj-kodeks/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/choosing-a-plot-legal-questions/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/vybor-uchastka-juridicheskie-voprosy-i-novyj-zemelnyj-kodeks/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/hello-dear-readers/</loc>
+		<lastmod>2015-12-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/zdravstvuite-dorogie-chitateli/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/hello-dear-readers/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/zdravstvuite-dorogie-chitateli/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/zdravstvuite-dorogie-chitateli/</loc>
 		<lastmod>2015-12-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/zdravstvuite-dorogie-chitateli/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/hello-dear-readers/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/zdravstvuite-dorogie-chitateli/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-1/</loc>
+		<lastmod>2015-12-20</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-1/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-1/</loc>
 		<lastmod>2015-12-20</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-1/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-1/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-1/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-2/</loc>
+		<lastmod>2015-12-27</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-2/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-2/</loc>
 		<lastmod>2015-12-27</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-2/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-2/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/oshibki-nachinayuschih-ekostroitelei-2/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-3-creating-an-eco-village/</loc>
+		<lastmod>2016-01-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/oshibki-nachinauschih-ekostroiteley-3-sozdanie-ekoposelenia/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-3-creating-an-eco-village/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/oshibki-nachinauschih-ekostroiteley-3-sozdanie-ekoposelenia/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/oshibki-nachinauschih-ekostroiteley-3-sozdanie-ekoposelenia/</loc>
 		<lastmod>2016-01-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/oshibki-nachinauschih-ekostroiteley-3-sozdanie-ekoposelenia/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/mistakes-of-beginner-eco-builders-3-creating-an-eco-village/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/oshibki-nachinauschih-ekostroiteley-3-sozdanie-ekoposelenia/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/freedom-from-within-is-back/</loc>
+		<lastmod>2016-02-04</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/svoboda-iznutri-vozvraschaetsya/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/freedom-from-within-is-back/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/svoboda-iznutri-vozvraschaetsya/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/svoboda-iznutri-vozvraschaetsya/</loc>
 		<lastmod>2016-02-04</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/svoboda-iznutri-vozvraschaetsya/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/freedom-from-within-is-back/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/svoboda-iznutri-vozvraschaetsya/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/planning-our-future-build/</loc>
+		<lastmod>2016-02-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/planiruem-buduschuyu-stroyku/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/planning-our-future-build/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/planiruem-buduschuyu-stroyku/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/planiruem-buduschuyu-stroyku/</loc>
 		<lastmod>2016-02-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/planiruem-buduschuyu-stroyku/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/planning-our-future-build/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/planiruem-buduschuyu-stroyku/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/thoughts-on-osb-living-space-heating-and-light-clay-straw/</loc>
+		<lastmod>2016-02-16</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/razmyshleniya-ob-osp-zhilom-prostranstve-otoplenii-i-lyogkom-samane/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/thoughts-on-osb-living-space-heating-and-light-clay-straw/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/razmyshleniya-ob-osp-zhilom-prostranstve-otoplenii-i-lyogkom-samane/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/razmyshleniya-ob-osp-zhilom-prostranstve-otoplenii-i-lyogkom-samane/</loc>
 		<lastmod>2016-02-16</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/razmyshleniya-ob-osp-zhilom-prostranstve-otoplenii-i-lyogkom-samane/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/thoughts-on-osb-living-space-heating-and-light-clay-straw/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/razmyshleniya-ob-osp-zhilom-prostranstve-otoplenii-i-lyogkom-samane/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/layout-part-1-vertical-thinking-and-tiny-houses/</loc>
+		<lastmod>2016-02-28</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/planirovka-chast-1-vertikalnoe-myshlenie-i-ideya-mikrodomov/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/layout-part-1-vertical-thinking-and-tiny-houses/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/planirovka-chast-1-vertikalnoe-myshlenie-i-ideya-mikrodomov/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/planirovka-chast-1-vertikalnoe-myshlenie-i-ideya-mikrodomov/</loc>
 		<lastmod>2016-02-28</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/planirovka-chast-1-vertikalnoe-myshlenie-i-ideya-mikrodomov/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/layout-part-1-vertical-thinking-and-tiny-houses/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/planirovka-chast-1-vertikalnoe-myshlenie-i-ideya-mikrodomov/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/layout-part-2-optimisation-ideas-and-21-tips/</loc>
+		<lastmod>2016-03-05</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/planirovka-chast-2-idei-optimizatsii-i-21-sovet/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/layout-part-2-optimisation-ideas-and-21-tips/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/planirovka-chast-2-idei-optimizatsii-i-21-sovet/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/planirovka-chast-2-idei-optimizatsii-i-21-sovet/</loc>
 		<lastmod>2016-03-05</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/planirovka-chast-2-idei-optimizatsii-i-21-sovet/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/layout-part-2-optimisation-ideas-and-21-tips/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/planirovka-chast-2-idei-optimizatsii-i-21-sovet/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/new-design-2016/</loc>
+		<lastmod>2016-03-06</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/new-design-2016/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/new-design-2016/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/new-design-2016/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/new-design-2016/</loc>
 		<lastmod>2016-03-06</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/new-design-2016/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/new-design-2016/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/new-design-2016/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/layout-part-3-our-method/</loc>
+		<lastmod>2016-03-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/planirovka-3-nash-metod/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/layout-part-3-our-method/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/planirovka-3-nash-metod/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/planirovka-3-nash-metod/</loc>
 		<lastmod>2016-03-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/planirovka-3-nash-metod/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/layout-part-3-our-method/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/planirovka-3-nash-metod/"/>
+	</url>
+	<url>
+		<loc>https://svobodaiznutri.com/en/are-earthbag-walls-reliable/</loc>
+		<lastmod>2018-10-23</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/nadyozhny-li-steny-doma-iz-meshkov/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/are-earthbag-walls-reliable/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/nadyozhny-li-steny-doma-iz-meshkov/"/>
 	</url>
 	<url>
 		<loc>https://svobodaiznutri.com/nadyozhny-li-steny-doma-iz-meshkov/</loc>
 		<lastmod>2018-10-23</lastmod>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://svobodaiznutri.com/nadyozhny-li-steny-doma-iz-meshkov/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://svobodaiznutri.com/en/are-earthbag-walls-reliable/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://svobodaiznutri.com/nadyozhny-li-steny-doma-iz-meshkov/"/>
 	</url>
 </urlset>
