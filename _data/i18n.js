@@ -1,31 +1,32 @@
+// Interface strings per language. Templates get the strings of the current page's language as `t`
+// (see `eleventyComputed.t` in eleventy.config.js). Tag and category names live in terms.js.
 module.exports = {
-
-  // Tags
-  strojka: 'стройка',
-  filosofiya: 'философия',
-  likbez: 'ликбез',
-  otoplenie: 'отопление',
-  budni: 'будни',
-  fundament: 'фундамент',
-  krysha: 'крыша',
-  video: 'видео',
-  planirovanie: 'планирование',
-  'spisok-literatury': 'список литературы',
-  novosti: 'новости',
-  elektrichestvo: 'электричество',
-  teoriya: 'теория',
-  opyt: 'опыт',
-  mikrodom: 'микродом',
-
-  // Categories
-  'eko-stroitelstvo': 'Строительство',
-  'eko-proektirovanie': 'Проектирование',
-  'eko-otoplenie': 'Отопление',
-  'eko-myshlenie': 'Эко-мышление',
-  'eko-fundament': 'Фундамент',
-  'eko-elektrichestvo': 'Эко-электричество',
-  'news': 'Новости',
-
-  'vseStatyi': 'Все статьи',
-
+	ru: {
+		allPosts: 'Все статьи',
+		readMore: 'Читать далее',
+		previousPost: 'Предыдущая статья',
+		nextPost: 'Следующая статья',
+		comments: 'Комментарии',
+		popularPosts: 'Популярные статьи',
+		menu: 'Меню',
+		pages: 'Страницы',
+		previousPage: 'Предыдущая страница',
+		nextPage: 'Следующая страница',
+		logo: 'Логотип',
+		language: 'Язык',
+	},
+	en: {
+		allPosts: 'All posts',
+		readMore: 'Read more',
+		previousPost: 'Previous post',
+		nextPost: 'Next post',
+		comments: 'Comments',
+		popularPosts: 'Popular posts',
+		menu: 'Menu',
+		pages: 'Pages',
+		previousPage: 'Previous page',
+		nextPage: 'Next page',
+		logo: 'Logo',
+		language: 'Language',
+	},
 }

@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="{{ metadata.language }}">
+<html lang="{{ site.language }}">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="generator" content="{{ eleventy.generator }}">
+	{%- if noindex %}
+	<meta name="robots" content="noindex">
+	{%- endif %}
 
-	<link rel="manifest" href="/manifest.json">
+	<link rel="manifest" href="{{ site.manifest }}">
 	<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
 	<link rel="icon" href="/favicon.ico" type="image/x-icon">
 	<link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
@@ -16,7 +19,7 @@
 	<meta name="msapplication-TileColor" content="#978572">
 	<meta name="msapplication-TileImage" content="/images/favicons/ms-icon-114x114.png">
 
-	<title>{% if title %}{{ title }} | {% endif %}{{ metadata.title }}</title>
+	<title>{% if title %}{{ title }} | {% endif %}{{ site.title }}</title>
 
 	<link rel="stylesheet" href="/reset.css">
 	<link rel="stylesheet" href="/style.css">
@@ -27,6 +30,8 @@
 	</style></noscript>
 	<link href="https://fonts.googleapis.com/css?family=Ubuntu:400,700%7CUbuntu+Condensed&subset=latin,cyrillic" rel="stylesheet">
 
+	{#- URLs of this page in each language: listings set `alternates`, posts and pages are matched by folder #}
+	{%- set pageAlternates = alternates or (page.inputPath | alternatesOf(collections.translations)) %}
 	{% include "seo.njk" %}
 
 	<meta name="yandex-verification" content="54f2d7ee5a4d2b80" /> {# yandex webmaster #}
@@ -38,7 +43,11 @@
 
 	<main id="blog" class="page">
 		<div class="grid">
-			<div class="archive-notice" role="note">{{ metadata.archiveNotice }}</div>
+			<div class="archive-notice" role="note">{{ site.archiveNotice }}
+				{%- if lang == "en" %} {{ site.translationNotice }}
+				{%- if pageAlternates.ru %} <a href="{{ pageAlternates.ru }}" hreflang="ru" lang="ru">{{ site.translationOriginal }}</a>{% endif %}
+				{%- endif -%}
+			</div>
 
 			<section id="content" class="blog post">
 				{{ content | safe }}

@@ -19,14 +19,17 @@ function initLightbox() {
 		.filter(img => !img.closest('.gal'))
 	if (!galleries.length && !images.length) return
 
+	const labels = document.documentElement.lang === 'en'
+		? { close: 'Close', prev: 'Previous photo', next: 'Next photo' }
+		: { close: 'Закрыть', prev: 'Предыдущее фото', next: 'Следующее фото' }
 	const box = document.createElement('div')
 	box.className = 'lightbox'
 	box.hidden = true
 	box.innerHTML = `
-		<button class="lightbox-close" aria-label="Закрыть">&times;</button>
-		<button class="lightbox-prev" aria-label="Предыдущее фото">&lsaquo;</button>
+		<button class="lightbox-close" aria-label="${labels.close}">&times;</button>
+		<button class="lightbox-prev" aria-label="${labels.prev}">&lsaquo;</button>
 		<figure><img alt=""><figcaption></figcaption></figure>
-		<button class="lightbox-next" aria-label="Следующее фото">&rsaquo;</button>
+		<button class="lightbox-next" aria-label="${labels.next}">&rsaquo;</button>
 	`
 	document.body.appendChild(box)
 	const img = box.querySelector('img')

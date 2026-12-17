@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.listingPages
+  size: 1
+  alias: listing
+permalink: "{{ listing.url }}"
+eleventyExcludeFromCollections: true
+---
+{#- Home page, categories and tags in both languages; `listing` items are built in eleventy.config.js -#}
+<h1 class="hid-h1">{{ title or site.title }}</h1>
+
+{%- set postslist = listing.posts %}
+{% include "postslist.njk" %}
+
+{%- set pager = listing.pager %}
+{% include "pagination.njk" %}

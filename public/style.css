@@ -432,6 +432,58 @@ iframe { max-width: 100% !important; width: 100%; margin-left: auto; margin: 1em
 	#footer .grid { text-align: center; }
 		#footer .metrics { padding: 0 1rem;}
 		#footer a { color: #fff; }
+
+/* RU / EN switch: in the header (next to the burger) and in the footer */
+.lang-switch {
+	display: flex;
+	align-items: center;
+	gap: 0.25em;
+	font-family: 'Ubuntu Condensed', sans-serif;
+	text-transform: uppercase;
+	line-height: 1;
+}
+	.lang-switch a,
+	.lang-switch span {
+		padding: 0.375em 0.5em;
+		color: #181310;
+	}
+	.lang-switch .current {
+		background: url('images/wood-dark.png') center center repeat #181310;
+		color: #fff;
+	}
+	.lang-switch a:hover,
+	.lang-switch a:focus {
+		text-decoration: none;
+		background: url('images/wood-dark.png') center center repeat #181310;
+		color: #fff;
+	}
+/* Below 768px there is no room for it next to the logo: there it is the last item of the burger menu */
+#header .header-content .lang-switch {
+	display: none;
+	margin-left: auto;
+	margin-right: 1rem;
+	font-size: 1.125em;
+}
+#header .menu-mobile .lang-switch {
+	display: flex;
+	justify-content: center;
+	padding: 0.5em 1em 1em;
+	font-size: 1.125em;
+}
+	#header .menu-mobile .lang-switch a,
+	#header .menu-mobile .lang-switch span {
+		display: inline-block;
+		padding: 0.375em 0.75em;
+	}
+@media ( min-width: 768px ) {
+	#header .header-content .lang-switch { display: flex; }
+	#header .menu-mobile .lang-switch { display: none; }
+}
+#footer .lang-switch {
+	justify-content: center;
+	padding-top: 0.5em;
+}
+	#footer .lang-switch a { color: #fff; }
 		.vk {
 			width: 2em;
 			height: 2em;

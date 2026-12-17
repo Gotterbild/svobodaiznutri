@@ -1,9 +1,10 @@
 <nav>
 	{% for item in menu %}
+		{%- set name = (item.term | termName(lang)) if item.term else t.allPosts %}
 		<a
 			class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home"
-			title="{{item.i18n | i18n}}"
-			href="{{ item.url }}"
-		>{{item.i18n | i18n}}</a>
+			title="{{ name }}"
+			href="{{ (item.term | termUrl('category', lang)) if item.term else ('/en/' if lang == 'en' else '/') }}"
+		>{{ name }}</a>
 	{% endfor %}
 </nav>

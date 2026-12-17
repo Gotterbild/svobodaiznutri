@@ -34,6 +34,7 @@
 	blockquote { margin: 2em -2rem; }
 	#footer { line-height: 1; }
 	#footer .left { padding: 0.5em 0; }
+	#footer .lang-switch { float: right; padding-top: 0; }
 }
 
 @media ( min-width: 1024px ) {

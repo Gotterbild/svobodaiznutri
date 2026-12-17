@@ -1,13 +1,26 @@
-{%- set seoDescription = description or metadata.description %}
-{%- set seoImage = metadata.url + ((page.url + "images/" + coverImage) if coverImage else "/images/default.png") %}
-{%- set seoKeywords = keywords or metadata.keywords %}
+{%- set isArticle = layout == "layouts/post.njk" or layout == "layouts/page.njk" %}
+{%- set seoDescription = description or ((content | summary) if isArticle) or site.description %}
+{%- set seoImage = metadata.url + ((assetBase + "images/" + coverImage) if coverImage else "/images/default.png") %}
+{%- set seoKeywords = keywords or site.keywords %}
 <meta name="description" content="{{ seoDescription }}">
 <link rel="canonical" href="{{ metadata.url }}{{ page.url }}">
-<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
+{#- hreflang: every language version lists all versions, itself included; Russian is the original #}
+{%- if pageAlternates.ru and pageAlternates.en %}
+<link rel="alternate" hreflang="ru" href="{{ metadata.url }}{{ pageAlternates.ru }}">
+<link rel="alternate" hreflang="en" href="{{ metadata.url }}{{ pageAlternates.en }}">
+<link rel="alternate" hreflang="x-default" href="{{ metadata.url }}{{ pageAlternates.ru }}">
+{%- endif %}
+<link rel="alternate" href="{{ site.feed }}" type="application/atom+xml" title="{{ site.title }}">
 
-<meta property="og:site_name" content="{{ metadata.title }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:locale" content="{{ site.locale }}">
+{%- if lang == "en" and pageAlternates.ru %}
+<meta property="og:locale:alternate" content="{{ metadata.locale }}">
+{%- elif lang != "en" and pageAlternates.en %}
+<meta property="og:locale:alternate" content="{{ metadata.en.locale }}">
+{%- endif %}
 <meta property="og:type" content="{{ 'article' if layout == 'layouts/post.njk' else 'website' }}">
-<meta property="og:title" content="{{ title or metadata.title }}">
+<meta property="og:title" content="{{ title or site.title }}">
 <meta property="og:description" content="{{ seoDescription }}">
 <meta property="og:url" content="{{ metadata.url }}{{ page.url }}">
 <meta property="og:image" content="{{ seoImage }}">
@@ -16,11 +29,33 @@
 {%- if layout == "layouts/post.njk" %}
 <meta property="article:published_time" content="{{ page.date | htmlDateString }}">
 {%- for item in tags %}
-<meta property="article:tag" content="{{ item | i18n }}">
+<meta property="article:tag" content="{{ item | termName(lang) }}">
 {%- endfor %}
 {%- endif %}
 
+{%- if layout == "layouts/post.njk" %}
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "BlogPosting",
+	"headline": {{ title | dump | safe }},
+	"description": {{ seoDescription | dump | safe }},
+	"datePublished": "{{ page.date | htmlDateString }}",
+	"image": "{{ seoImage }}",
+	"url": "{{ metadata.url }}{{ page.url }}",
+	"inLanguage": "{{ site.language }}",
+	"author": { "@type": "Person", "name": {{ site.author.name | dump | safe }} },
+	"publisher": { "@type": "Organization", "name": {{ site.title | dump | safe }}, "url": "{{ metadata.url }}{{ '/en/' if lang == 'en' else '/' }}" }
+	{%- if lang == "en" and pageAlternates.ru %},
+	"translationOfWork": { "@id": "{{ metadata.url }}{{ pageAlternates.ru }}" }
+	{%- elif lang != "en" and pageAlternates.en %},
+	"workTranslation": { "@id": "{{ metadata.url }}{{ pageAlternates.en }}" }
+	{%- endif %}
+}
+</script>
+{%- endif %}
+
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="{{ title or metadata.title }}">
+<meta name="twitter:title" content="{{ title or site.title }}">
 <meta name="twitter:description" content="{{ seoDescription }}">
 <meta name="twitter:image" content="{{ seoImage }}">

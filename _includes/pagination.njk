@@ -2,9 +2,9 @@
     Expects `pager`: { pageNumber (0-based), hrefs, previous, next } -#}
 {%- if pager.hrefs.length > 1 %}
 	<div id="nav-below">
-		<nav id="post_nav" aria-label="Страницы">
+		<nav id="post_nav" aria-label="{{ t.pages }}">
 			{%- if pager.previous %}
-				<a class="prev page-numbers" href="{{ pager.previous }}" aria-label="Предыдущая страница">&lt;</a>
+				<a class="prev page-numbers" href="{{ pager.previous }}" aria-label="{{ t.previousPage }}">&lt;</a>
 			{%- endif %}
 			{%- for n in pager.pageNumber | paginationItems(pager.hrefs.length) %}
 				{%- if n == "…" %}
@@ -16,7 +16,7 @@
 				{%- endif %}
 			{%- endfor %}
 			{%- if pager.next %}
-				<a class="next page-numbers" href="{{ pager.next }}" aria-label="Следующая страница">&gt;</a>
+				<a class="next page-numbers" href="{{ pager.next }}" aria-label="{{ t.nextPage }}">&gt;</a>
 			{%- endif %}
 		</nav>
 	</div>

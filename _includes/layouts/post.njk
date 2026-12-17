@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 ---
-{%- set postImage = (page.url + "images/" + coverImage) if coverImage else "/images/default.png" %}
+{%- set postImage = (assetBase + "images/" + coverImage) if coverImage else "/images/default.png" %}
 <article>
 	<div
 		{% if coverImage === false %}
@@ -14,11 +14,11 @@ layout: layouts/base.njk
 		<header id="post">
 			<h1>{{ title }}</h1>
 			<div class="meta">
-				<time class="date" datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time>
+				<time class="date" datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate(lang) }}</time>
 				{%- if tags %}
 					<span class="divider"></span>
 					{% for tag in tags -%}
-						<a class="tag" href="{{ tag | tagLink }}">{{ tag | i18n }}</a>{% if not loop.last %},{% endif %}
+						<a class="tag" href="{{ tag | termUrl('tag', lang) }}">{{ tag | termName(lang) }}</a>{% if not loop.last %},{% endif %}
 					{% endfor %}
 				{%- endif %}
 			</div>
@@ -28,22 +28,26 @@ layout: layouts/base.njk
 	<div class="text">
 		{{ content | safe }}
 
-		{%- set previousPost = collections.posts | getPreviousCollectionItem(page) %}
+		{%- set langPosts = collections.postsEn if lang == "en" else collections.posts %}
+		{%- set previousPost = langPosts | getPreviousCollectionItem(page) %}
 		{%- if previousPost %}
 			<a href="{{ previousPost.url }}" class="prev">
-				<div>Предыдущая статья</div>
+				<div>{{ t.previousPost }}</div>
 				<span>«{{ previousPost.data.title }}»</span>
 			</a>
 		{%- endif %}
 
-		{%- set nextPost = collections.posts | getNextCollectionItem(page) %}
+		{%- set nextPost = langPosts | getNextCollectionItem(page) %}
 		{%- if nextPost %}
 			<a href="{{ nextPost.url }}" class="next">
-				<div>Следующая статья</div>
+				<div>{{ t.nextPost }}</div>
 				<span>«{{ nextPost.data.title }}»</span>
 			</a>
 		{%- endif %}
 	</div>
 </article>
 
+{#- Comments are shown only on the Russian original, as they were written -#}
+{% if lang != "en" %}
 {% include "comments.njk" %}
+{% endif %}

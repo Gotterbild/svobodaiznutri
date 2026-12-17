@@ -1,34 +1,36 @@
 ---
-# Metadata comes from _data/metadata.js
+# Metadata comes from _data/metadata.js (`site` is its version in the feed's language)
 # /feed/ is the old WordPress feed URL: GitHub Pages serves it from feed/index.html
 pagination:
-  data: feedUrls
+  data: feeds
   size: 1
-  alias: feedUrl
-feedUrls:
-  - /feed/feed.xml
-  - /feed/index.html
-permalink: "{{ feedUrl }}"
+  alias: feed
+feeds:
+  - { url: /feed/feed.xml, lang: ru }
+  - { url: /feed/index.html, lang: ru }
+  - { url: /en/feed/feed.xml, lang: en }
+permalink: "{{ feed.url }}"
 ---
+{%- set feedPosts = collections.postsEn if lang == "en" else collections.posts -%}
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ metadata.language }}">
-	<title>{{ metadata.title }}</title>
-	<subtitle>{{ metadata.description }}</subtitle>
-	<link href="{{ '/feed/feed.xml' | htmlBaseUrl(metadata.url) }}" rel="self"/>
-	<link href="{{ metadata.url | addPathPrefixToFullUrl }}"/>
-	<updated>{{ collections.posts | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
-	<id>{{ metadata.url }}/</id>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ site.language }}">
+	<title>{{ site.title }}</title>
+	<subtitle>{{ site.description }}</subtitle>
+	<link href="{{ site.feed | htmlBaseUrl(metadata.url) }}" rel="self"/>
+	<link href="{{ ('/en/' if lang == 'en' else '/') | htmlBaseUrl(metadata.url) }}"/>
+	<updated>{{ feedPosts | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
+	<id>{{ ('/en/' if lang == 'en' else '/') | htmlBaseUrl(metadata.url) }}</id>
 	<author>
-		<name>{{ metadata.author.name }}</name>
+		<name>{{ site.author.name }}</name>
 	</author>
-	{%- for post in collections.posts | reverse %}
+	{%- for post in feedPosts | reverse %}
 	{% set absolutePostUrl %}{{ post.url | htmlBaseUrl(metadata.url) }}{% endset %}
 	<entry>
 		<title>{{ post.data.title }}</title>
 		<link href="{{ absolutePostUrl }}"/>
 		<updated>{{ post.date | dateToRfc3339 }}</updated>
 		<id>{{ absolutePostUrl }}</id>
-		<content type="html">{{ post.templateContent | transformWithHtmlBase(absolutePostUrl, post.url) }}</content>
+		<content type="html">{{ post.templateContent | rebaseAssets(post.data.assetBase or post.url) | transformWithHtmlBase(absolutePostUrl, post.url) }}</content>
 	</entry>
 	{%- endfor %}
 </feed>

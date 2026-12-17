@@ -5,11 +5,20 @@ const { DateTime } = require("luxon");
 const pluginRss = require("@11ty/eleventy-plugin-rss");
 const { EleventyHtmlBasePlugin } = require("@11ty/eleventy");
 
+const matter = require("gray-matter");
+
 const pluginDrafts = require("./eleventy.config.drafts.js");
+const metadata = require("./_data/metadata.js");
 const i18n = require("./_data/i18n.js");
+const terms = require("./_data/terms.js");
+const categoryInfo = require("./_data/categoryInfo.js");
 
 const POSTS_GLOB = "content/blog/**/*.md";
 const POSTS_PER_PAGE = 7;
+
+// Russian is the original language and keeps the old WordPress URLs; English pages live under `/en/`.
+const LANGS = ["ru", "en"];
+const DATE_FORMATS = { ru: "dd.LL.yyyy", en: "LLL d, yyyy" };
 
 /** @param {import('@11ty/eleventy').UserConfig} eleventyConfig */
 module.exports = function(eleventyConfig) {
@@ -26,12 +35,13 @@ module.exports = function(eleventyConfig) {
 	eleventyConfig.on("eleventy.after", copyPageAssets);
 	eleventyConfig.addWatchTarget("content/**/*.{jpg,jpeg,png,gif,pdf,doc}");
 
-	// Post images: lazy loading, and those with a full-resolution copy in `images/full/` open it in the lightbox
+	// Post images: lazy loading, and those with a full-resolution copy in `images/full/` open it in the lightbox.
+	// An English translation has no assets of its own: its relative links point to the Russian page's folder.
 	eleventyConfig.addTransform("postImages", function(content) {
 		if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
 		const fullDir = path.join(path.dirname(this.page.inputPath), "images", "full");
 		const hasFull = fs.existsSync(fullDir);
-		return content.replace(/<img src="images\/([^"\/]+)"([^>]*)>/g, (tag, name, attrs) => {
+		const html = content.replace(/<img src="images\/((?:en\/)?[^"\/]+)"([^>]*)>/g, (tag, name, attrs) => {
 			let extra = "";
 			if (hasFull && !attrs.includes("data-full") && fs.existsSync(path.join(fullDir, decodeURIComponent(name)))) {
 				extra += ` data-full="images/full/${name}"`;
@@ -39,6 +49,17 @@ module.exports = function(eleventyConfig) {
 			if (!attrs.includes("loading=")) extra += ` loading="lazy" decoding="async"`;
 			return `<img src="images/${name}"${attrs}${extra}>`;
 		});
+		const bundle = bundleInfo(this.page.inputPath);
+		return bundle && bundle.lang === "en" ? rebaseAssets(html, ruUrlOf(this.page.inputPath)) : html;
+	});
+
+	// Language of every page: `lang` (English pages set `lang: en`; no `lang` means Russian),
+	// `t` (interface strings), `site` (metadata in that language), `assetBase` (URL of the folder with the page's images)
+	eleventyConfig.addGlobalData("eleventyComputed.t", () => data => i18n[data.lang] || i18n.ru);
+	eleventyConfig.addGlobalData("eleventyComputed.site", () => data => data.lang === "en" ? { ...metadata, ...metadata.en } : metadata);
+	eleventyConfig.addGlobalData("eleventyComputed.assetBase", () => data => {
+		const bundle = bundleInfo(data.page.inputPath);
+		return bundle && bundle.lang === "en" ? ruUrlOf(data.page.inputPath) : data.page.url;
 	});
 
 	// App plugins
@@ -49,22 +70,29 @@ module.exports = function(eleventyConfig) {
 	eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
 
 	// Collections
-	eleventyConfig.addCollection("posts", collectionApi => {
-		return collectionApi.getFilteredByGlob(POSTS_GLOB);
-	});
+	eleventyConfig.addCollection("posts", collectionApi => postsOf(collectionApi, "ru"));
+	eleventyConfig.addCollection("postsEn", collectionApi => postsOf(collectionApi, "en"));
 
-	// One item per listing page of each category / tag, for `/category/<slug>/page/N/` style URLs
-	eleventyConfig.addCollection("categoryPages", collectionApi => {
-		return termPages(collectionApi.getFilteredByGlob(POSTS_GLOB), "categories", "/category/");
-	});
-	eleventyConfig.addCollection("tagPages", collectionApi => {
-		return termPages(collectionApi.getFilteredByGlob(POSTS_GLOB), "tags", "/tag/");
+	// One item per listing page in both languages: home `/page/N/`, `/category/<slug>/page/N/`, `/tag/<slug>/page/N/`
+	eleventyConfig.addCollection("listingPages", listingPages);
+
+	// Posts and pages by bundle folder name: { "<key>": { ru: { url, title }, en: { url, title } } }
+	eleventyConfig.addCollection("translations", collectionApi => {
+		const map = {};
+		for (const item of collectionApi.getAll()) {
+			const bundle = bundleInfo(item.inputPath);
+			if (!bundle) continue;
+			map[bundle.key] = map[bundle.key] || {};
+			map[bundle.key][bundle.lang] = { url: item.url, title: item.data.title };
+		}
+		return map;
 	});
 
 	// Filters
-	eleventyConfig.addFilter("readableDate", (dateObj, format, zone) => {
+	eleventyConfig.addFilter("readableDate", (dateObj, lang) => {
 		// Formatting tokens for Luxon: https://moment.github.io/luxon/#/formatting?id=table-of-tokens
-		return DateTime.fromJSDate(dateObj, { zone: zone || "utc" }).setLocale("ru").toFormat(format || "dd.LL.yyyy");
+		lang = lang || "ru";
+		return DateTime.fromJSDate(dateObj, { zone: "utc" }).setLocale(lang).toFormat(DATE_FORMATS[lang]);
 	});
 
 	eleventyConfig.addFilter("htmlDateString", (dateObj) => {
@@ -85,9 +113,28 @@ module.exports = function(eleventyConfig) {
 		return content.split("\n")[0];
 	});
 
-	eleventyConfig.addFilter("tagLink", (value) => `/tag/${value}/`);
-	eleventyConfig.addFilter("categoryLink", (value) => `/category/${value}/`);
-	eleventyConfig.addFilter("i18n", (key) => i18n[key] || key);
+	eleventyConfig.addFilter("termName", (term, lang) => (terms[term] && terms[term][lang || "ru"]) || term);
+	eleventyConfig.addFilter("termUrl", (term, kind, lang) => listingUrl(lang || "ru", kind, term, 0));
+	eleventyConfig.addFilter("rebaseAssets", rebaseAssets);
+
+	// Meta description of a post or page without its own: the first paragraph of its text, cut to ~160 characters
+	eleventyConfig.addFilter("summary", (html, maxLength = 160) => {
+		const text = html.split('<div class="text">')[1] || "";
+		for (const [, paragraph] of text.matchAll(/<p>([\s\S]*?)<\/p>/g)) {
+			const plain = decodeEntities(paragraph.replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim();
+			if (plain.length < 40) continue;
+			if (plain.length <= maxLength) return plain;
+			return plain.slice(0, maxLength).replace(/\s+\S*$/, "") + "…";
+		}
+		return "";
+	});
+
+	// URLs of a post or page in each language: { ru: "/slug/", en: "/en/english-slug/" }
+	eleventyConfig.addFilter("alternatesOf", (inputPath, translations) => {
+		const bundle = bundleInfo(inputPath);
+		const versions = (bundle && translations[bundle.key]) || {};
+		return Object.fromEntries(LANGS.filter(lang => versions[lang]).map(lang => [lang, versions[lang].url]));
+	});
 
 	// Page numbers for WordPress-like pagination: 1 … 4 5 [6] 7 8 … 11
 	// (same as WP `paginate_links` with end_size = 1, mid_size = 2)
@@ -137,25 +184,100 @@ module.exports = function(eleventyConfig) {
 	};
 };
 
-// Splits posts by term (category or tag) into listing pages of POSTS_PER_PAGE, newest first
-function termPages(posts, dataKey, baseUrl) {
-	const byTerm = new Map();
-	for (const post of [...posts].reverse()) {
-		for (const term of post.data[dataKey] || []) {
-			if (!byTerm.has(term)) byTerm.set(term, []);
-			byTerm.get(term).push(post);
+const ENTITIES = { amp: "&", quot: '"', apos: "'", lt: "<", gt: ">", nbsp: " ", laquo: "«", raquo: "»", mdash: "—", ndash: "–", hellip: "…" };
+function decodeEntities(text) {
+	return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (entity, code) => {
+		if (code[0] === "#") return String.fromCodePoint(code[1].toLowerCase() === "x" ? parseInt(code.slice(2), 16) : parseInt(code.slice(1), 10));
+		return ENTITIES[code.toLowerCase()] || entity;
+	});
+}
+
+// Russian posts and pages: `<key>/<key>.md`; their English translations: `<key>/<key>.en.md`
+function bundleInfo(inputPath) {
+	if (!inputPath) return null;
+	const key = path.basename(path.dirname(inputPath));
+	const name = path.basename(inputPath);
+	if (name === `${key}.md`) return { key, lang: "ru" };
+	if (name === `${key}.en.md`) return { key, lang: "en" };
+	return null;
+}
+
+// URL of the Russian original of an English translation (its folder holds the images)
+const ruUrls = new Map();
+function ruUrlOf(inputPath) {
+	const dir = path.dirname(inputPath);
+	if (!ruUrls.has(dir)) {
+		const file = path.join(dir, `${path.basename(dir)}.md`);
+		const permalink = fs.existsSync(file) && matter.read(file).data.permalink;
+		if (!permalink) throw new Error(`No Russian original with a permalink for ${inputPath}`);
+		ruUrls.set(dir, permalink);
+	}
+	return ruUrls.get(dir);
+}
+
+// Relative links to the page's own assets (`images/…`) → absolute links into `base`
+function rebaseAssets(html, base) {
+	return html.replace(/(src|href|data-full)="images\//g, `$1="${base}images/`);
+}
+
+function postsOf(collectionApi, lang) {
+	return collectionApi.getFilteredByGlob(POSTS_GLOB).filter(item => (item.data.lang || "ru") === lang);
+}
+
+function termSlug(term, lang) {
+	if (lang === "ru") return term;
+	if (!terms[term]) throw new Error(`Term "${term}" is missing in _data/terms.js`);
+	return terms[term].slug;
+}
+
+// URL of listing page `index` (0-based) of the home page (`term` null), a category or a tag
+function listingUrl(lang, kind, term, index) {
+	const prefix = lang === "ru" ? "" : `/${lang}`;
+	const base = kind === "home" ? "/" : `/${kind}/${termSlug(term, lang)}/`;
+	return `${prefix}${base}${index ? `page/${index + 1}/` : ""}`;
+}
+
+function listingPages(collectionApi) {
+	// Posts of every listing, newest first
+	const groups = [];
+	for (const lang of LANGS) {
+		const posts = [...postsOf(collectionApi, lang)].reverse();
+		if (!posts.length) continue;
+		groups.push({ lang, kind: "home", term: null, posts });
+		for (const [kind, dataKey] of [["category", "categories"], ["tag", "tags"]]) {
+			const byTerm = new Map();
+			for (const post of posts) {
+				for (const term of post.data[dataKey] || []) {
+					if (!byTerm.has(term)) byTerm.set(term, []);
+					byTerm.get(term).push(post);
+				}
+			}
+			for (const [term, termPosts] of byTerm) groups.push({ lang, kind, term, posts: termPosts });
 		}
 	}
+	const pageCount = group => Math.ceil(group.posts.length / POSTS_PER_PAGE);
 
 	const pages = [];
-	for (const [term, termPosts] of byTerm) {
-		const total = Math.ceil(termPosts.length / POSTS_PER_PAGE);
-		const hrefs = Array.from({ length: total }, (_, i) => `${baseUrl}${term}/${i ? `page/${i + 1}/` : ""}`);
+	for (const group of groups) {
+		const { lang, kind, term } = group;
+		const total = pageCount(group);
+		const hrefs = Array.from({ length: total }, (_, i) => listingUrl(lang, kind, term, i));
+		const others = groups.filter(other => other.lang !== lang && other.kind === kind && other.term === term);
+		const info = kind === "category" && categoryInfo[term] ? categoryInfo[term][lang] || {} : {};
 		for (let i = 0; i < total; i++) {
+			const alternates = { [lang]: hrefs[i] };
+			for (const other of others) {
+				if (i < pageCount(other)) alternates[other.lang] = listingUrl(other.lang, kind, term, i);
+			}
 			pages.push({
+				lang,
+				kind,
 				term,
 				url: hrefs[i],
-				posts: termPosts.slice(i * POSTS_PER_PAGE, (i + 1) * POSTS_PER_PAGE),
+				title: kind === "home" ? undefined : info.name || (terms[term] && terms[term][lang]) || term,
+				description: info.description,
+				alternates,
+				posts: group.posts.slice(i * POSTS_PER_PAGE, (i + 1) * POSTS_PER_PAGE),
 				pager: { pageNumber: i, hrefs, previous: hrefs[i - 1], next: hrefs[i + 1] },
 			});
 		}

@@ -3,15 +3,31 @@ permalink: /sitemap.xml
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="utf-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- set homes = [{ url: "/", posts: collections.posts }, { url: "/en/", posts: collections.postsEn }] %}
+{%- for home in homes %}
+{%- if home.posts.length %}
 	<url>
-		<loc>{{ "/" | htmlBaseUrl(metadata.url) }}</loc>
-		<lastmod>{{ collections.posts | getNewestCollectionItemDate | htmlDateString }}</lastmod>
+		<loc>{{ home.url | htmlBaseUrl(metadata.url) }}</loc>
+		<lastmod>{{ home.posts | getNewestCollectionItemDate | htmlDateString }}</lastmod>
+		{%- if collections.postsEn.length %}
+		<xhtml:link rel="alternate" hreflang="ru" href="{{ '/' | htmlBaseUrl(metadata.url) }}"/>
+		<xhtml:link rel="alternate" hreflang="en" href="{{ '/en/' | htmlBaseUrl(metadata.url) }}"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="{{ '/' | htmlBaseUrl(metadata.url) }}"/>
+		{%- endif %}
 	</url>
+{%- endif %}
+{%- endfor %}
 {%- for page in collections.all %}
+	{%- set versions = page.inputPath | alternatesOf(collections.translations) %}
 	<url>
 		<loc>{{ page.url | htmlBaseUrl(metadata.url) }}</loc>
 		<lastmod>{{ page.date | htmlDateString }}</lastmod>
+		{%- if versions.ru and versions.en %}
+		<xhtml:link rel="alternate" hreflang="ru" href="{{ versions.ru | htmlBaseUrl(metadata.url) }}"/>
+		<xhtml:link rel="alternate" hreflang="en" href="{{ versions.en | htmlBaseUrl(metadata.url) }}"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="{{ versions.ru | htmlBaseUrl(metadata.url) }}"/>
+		{%- endif %}
 	</url>
 {%- endfor %}
 </urlset>

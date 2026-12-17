@@ -1,3 +1,6 @@
 module.exports = {
-	eleventyExcludeFromCollections: true
+	eleventyExcludeFromCollections: true,
+	eleventyComputed: {
+		lang: data => data.feed.lang,
+	},
 }
